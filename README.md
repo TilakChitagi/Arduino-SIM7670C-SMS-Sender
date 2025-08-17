@@ -1,12 +1,12 @@
-# Arduino SIM7670C SMS Sender
+# Arduino GSM A7670C SMS Sender
 
-This project demonstrates how to send SMS messages using an **Arduino Uno** and a **SIM7670C GSM module**.  
+This project demonstrates how to send SMS messages using an **Arduino Uno** and a **GSM A7670C GSM module**.  
 It sends a fixed number of SMS messages to a predefined phone number using **AT commands**.
 
 ---
 
 ## Features
-- Initializes communication with the SIM7670C module via SoftwareSerial.  
+- Initializes communication with the GSM A7670C module via SoftwareSerial.  
 - Configures the GSM module in **Text SMS mode**.  
 - Sends up to **3 SMS messages** automatically.  
 - Stops execution after reaching the maximum message count.  
@@ -16,7 +16,7 @@ It sends a fixed number of SMS messages to a predefined phone number using **AT 
 
 ## Hardware Requirements
 - Arduino Uno (or compatible board)  
-- SIM7670C GSM Module  
+- GSM A7670C GSM Module  
 - SIM card with active SMS service  
 - Jumper wires  
 - Power supply for GSM module (recommended 12V/2A)  
@@ -25,14 +25,14 @@ It sends a fixed number of SMS messages to a predefined phone number using **AT 
 
 ## Circuit Connections
 
-| SIM7670C Pin | Arduino Pin |
+| GSM A7670C Pin | Arduino Pin |
 |--------------|-------------|
 | TX           | D3 (SoftwareSerial RX) |
 | RX           | D2 (SoftwareSerial TX) |
 | GND          | GND |
 | VCC          | 12V (external recommended) |
 
-> The SIM7670C requires stable 12V and sufficient current (up to 2A).  
+> The GSM A7670C requires stable 12V and sufficient current (up to 2A).  
 > Connect the GSM module ground to Arduino ground.
 
 ---
@@ -65,3 +65,8 @@ It sends a fixed number of SMS messages to a predefined phone number using **AT 
 2. Replace the phone number in the code:  
    ```cpp
    sendSMS("+91xxxxxxxxxx", "Hello from Arduino!");
+
+---
+
+Watch the full step-by-step tutorial here:  
+[Send SMS with Arduino Uno and SIM7670C GSM Module](https://youtu.be/PPnYhkwZN1o)
